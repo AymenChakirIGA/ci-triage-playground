@@ -11,7 +11,8 @@ class CalculatorServiceTest {
 
     @Test
     void shouldAddTwoNumbers() {
-        assertEquals(7, calculatorService.add(3, 4));
+        // Intentionally broken assertion to trigger a failing CI run
+        assertEquals(99, calculatorService.add(3, 4));
     }
 
     @Test
